@@ -1,0 +1,606 @@
+{
+  "schools": [
+    {
+      "name": "SÜTLÜCE",
+      "classes": [
+        {
+          "name": "5/A",
+          "students": [
+            {
+              "number": "8",
+              "name": "ALİ İHSAN ÇETİN",
+              "id": 1758529833090.0242
+            },
+            {
+              "number": "9",
+              "name": "AYFER AKTAN",
+              "id": 1758529833090.385
+            },
+            {
+              "number": "21",
+              "name": "AYSİMA YAKUT",
+              "id": 1758529833090.6755
+            },
+            {
+              "number": "22",
+              "name": "AYŞE TUĞRUL",
+              "id": 1758529833090.3086
+            },
+            {
+              "number": "23",
+              "name": "AZRA MEŞE",
+              "id": 1758529833090.7197
+            },
+            {
+              "number": "26",
+              "name": "BİLAL DENGİZ",
+              "id": 1758529833090.1821
+            },
+            {
+              "number": "28",
+              "name": "EBRAR ÇETİN",
+              "id": 1758529833090.427
+            },
+            {
+              "number": "32",
+              "name": "ENSAR EMİR TEMEL",
+              "id": 1758529833090.352
+            },
+            {
+              "number": "33",
+              "name": "FURKAN TAMER",
+              "id": 1758529833090.602
+            },
+            {
+              "number": "34",
+              "name": "GAMZENUR KAHRAMAN",
+              "id": 1758529833090.643
+            },
+            {
+              "number": "35",
+              "name": "HASAN CELAL KILINÇ",
+              "id": 1758529833090.3154
+            },
+            {
+              "number": "37",
+              "name": "HATİCE MEŞE",
+              "id": 1758529833090.975
+            },
+            {
+              "number": "41",
+              "name": "SAFA OĞUZ",
+              "id": 1758529833090.1147
+            },
+            {
+              "number": "42",
+              "name": "YAVUZHAN BAYRAM",
+              "id": 1758529833090.1028
+            },
+            {
+              "number": "46",
+              "name": "ZEYNEP AKDOĞAN",
+              "id": 1758529833090.7578
+            },
+            {
+              "number": "47",
+              "name": "ZEYNEP BERİL MEŞE",
+              "id": 1758529833090.6584
+            },
+            {
+              "number": "48",
+              "name": "ZÜMRANUR KILIÇ",
+              "id": 1758529833090.4404
+            },
+            {
+              "number": "59",
+              "name": "MUSTAFA ELŞEYH",
+              "id": 1758529833090.9443
+            }
+          ],
+          "id": 1758529826372
+        },
+        {
+          "name": "5/B",
+          "students": [
+            {
+              "number": "49",
+              "name": "AHMET YUSUF ZARİÇ",
+              "id": 1758530992418.0803
+            },
+            {
+              "number": "50",
+              "name": "ASLI KAYAN",
+              "id": 1758530992418.968
+            },
+            {
+              "number": "55",
+              "name": "AYŞE YİĞİT",
+              "id": 1758530992418.0654
+            },
+            {
+              "number": "56",
+              "name": "BARIŞ OĞUZ",
+              "id": 1758530992418.2866
+            },
+            {
+              "number": "57",
+              "name": "ELİF EYLÜL ÇETİN",
+              "id": 1758530992418.4795
+            },
+            {
+              "number": "58",
+              "name": "ELİF TURAN",
+              "id": 1758530992418.82
+            },
+            {
+              "number": "60",
+              "name": "ESMA KAYAN",
+              "id": 1758530992418.8384
+            },
+            {
+              "number": "61",
+              "name": "EYÜPHAN ÖNER",
+              "id": 1758530992418.6147
+            },
+            {
+              "number": "63",
+              "name": "İBRAHİM ENSAR APAYDIN",
+              "id": 1758530992418.9224
+            },
+            {
+              "number": "67",
+              "name": "İLKNUR DURAN",
+              "id": 1758530992418.5396
+            },
+            {
+              "number": "68",
+              "name": "İNCİ APAYDIN",
+              "id": 1758530992418.2554
+            },
+            {
+              "number": "70",
+              "name": "MUHAMMED ALTUNDAĞ",
+              "id": 1758530992418.9822
+            },
+            {
+              "number": "71",
+              "name": "SEMİH TAMER",
+              "id": 1758530992418.1711
+            },
+            {
+              "number": "78",
+              "name": "VEDAT ÇETİN",
+              "id": 1758530992418.6443
+            },
+            {
+              "number": "85",
+              "name": "YUNUS EMRE ASLAN",
+              "id": 1758530992418.5708
+            },
+            {
+              "number": "86",
+              "name": "ZEYNEP DENGİZ",
+              "id": 1758530992418.0881
+            },
+            {
+              "number": "87",
+              "name": "ZEYNEP HİRANUR DEĞİRMENCİ",
+              "id": 1758530992418.9949
+            }
+          ],
+          "id": 1758530985390
+        }
+      ],
+      "id": 1758529819786
+    },
+    {
+      "name": "LKJG",
+      "classes": [
+        {
+          "name": "55V",
+          "students": [
+            {
+              "number": "18",
+              "name": "AHMET KAYAN",
+              "id": 1758658232814.241
+            },
+            {
+              "number": "20",
+              "name": "EBRU BULUT",
+              "id": 1758658232814.7747
+            },
+            {
+              "number": "30",
+              "name": "AHMET TÜM",
+              "id": 1758658232814.492
+            },
+            {
+              "number": "40",
+              "name": "MUHAMMED HALAF",
+              "id": 1758658232814.0168
+            },
+            {
+              "number": "51",
+              "name": "EDİP ÇETİN",
+              "id": 1758658232814.4622
+            },
+            {
+              "number": "52",
+              "name": "ENFAL TAMER",
+              "id": 1758658232814.3037
+            },
+            {
+              "number": "53",
+              "name": "EYÜP SUBAŞI",
+              "id": 1758658232814.0623
+            },
+            {
+              "number": "54",
+              "name": "BEREN BAYRAM",
+              "id": 1758658232814.342
+            },
+            {
+              "number": "62",
+              "name": "ZEYNEP RANA KILIÇ",
+              "id": 1758658232815.1772
+            },
+            {
+              "number": "64",
+              "name": "MİNA NUR ÇETİN",
+              "id": 1758658232815.9202
+            },
+            {
+              "number": "65",
+              "name": "YAĞMUR SAKIZ",
+              "id": 1758658232815.6536
+            },
+            {
+              "number": "66",
+              "name": "MUHAMMED EMİR SUBAŞI",
+              "id": 1758658232815.164
+            },
+            {
+              "number": "69",
+              "name": "ÖMER GÜLEROĞLU",
+              "id": 1758658232815.517
+            },
+            {
+              "number": "72",
+              "name": "MUHAMMED MUHSİN TUĞRUL",
+              "id": 1758658232815.2024
+            },
+            {
+              "number": "73",
+              "name": "MUHAMMED SALİH YOLDAŞ",
+              "id": 1758658232815.6562
+            },
+            {
+              "number": "75",
+              "name": "MUSAP FAKİRULLAH KURTULUŞ",
+              "id": 1758658232815.5632
+            },
+            {
+              "number": "77",
+              "name": "SAMET DOĞDU",
+              "id": 1758658232815.656
+            },
+            {
+              "number": "79",
+              "name": "SEBİLE NUR MEŞE",
+              "id": 1758658232815.6733
+            },
+            {
+              "number": "82",
+              "name": "SEMİH OĞUZ",
+              "id": 1758658232815.4536
+            },
+            {
+              "number": "83",
+              "name": "TALHA BORAN",
+              "id": 1758658232815.8923
+            },
+            {
+              "number": "84",
+              "name": "ZEHRA KILINÇ",
+              "id": 1758658232815.1565
+            },
+            {
+              "number": "92",
+              "name": "ELİF ECRİN TAMER",
+              "id": 1758658232815.7832
+            },
+            {
+              "number": "94",
+              "name": "REYHAN AKTAN",
+              "id": 1758658232815.02
+            },
+            {
+              "number": "131",
+              "name": "MUHAMMED YİĞİT",
+              "id": 1758658232815.402
+            },
+            {
+              "number": "142",
+              "name": "BERKAY APAYDIN",
+              "id": 1758658232815.1333
+            },
+            {
+              "number": "155",
+              "name": "GÜLHAN SENA BOĞA",
+              "id": 1758658232815.424
+            }
+          ],
+          "id": 1758658222792
+        }
+      ],
+      "id": 1758658198035
+    }
+  ],
+  "criteriaByGrade": {
+    "5": [
+      "İSTİKLAL MARŞI'NIN 2. KITASI",
+      "İSTİKLAL MARŞI'NIN TARİHÇESİ",
+      "MEHMET AKİF ERSOY'UN HAYATI",
+      "ALİ RIFAT ÇAĞATAY'IN HAYATI",
+      "OSMAN ZEKİ ÜNGÖR'ÜN HAYATI"
+    ],
+    "6": [],
+    "7": [],
+    "8": []
+  },
+  "exams": [
+    {
+      "id": 1758697825622,
+      "name": "1. SINAV",
+      "school": "SÜTLÜCE",
+      "schoolIndex": 0,
+      "semester": "1",
+      "class": "5/A",
+      "classIndex": 0,
+      "grade": "5",
+      "criteriaWithDeadlines": [
+        {
+          "criteria": "İSTİKLAL MARŞI'NIN 2. KITASI",
+          "deadline": "2025-09-26"
+        },
+        {
+          "criteria": "İSTİKLAL MARŞI'NIN TARİHÇESİ",
+          "deadline": "2025-09-29"
+        },
+        {
+          "criteria": "MEHMET AKİF ERSOY'UN HAYATI",
+          "deadline": "2025-09-30"
+        },
+        {
+          "criteria": "ALİ RIFAT ÇAĞATAY'IN HAYATI",
+          "deadline": "2025-10-01"
+        },
+        {
+          "criteria": "OSMAN ZEKİ ÜNGÖR'ÜN HAYATI",
+          "deadline": "2025-10-02"
+        }
+      ],
+      "students": [
+        {
+          "number": "8",
+          "name": "ALİ İHSAN ÇETİN",
+          "id": 1758529833090.0242
+        },
+        {
+          "number": "9",
+          "name": "AYFER AKTAN",
+          "id": 1758529833090.385
+        },
+        {
+          "number": "21",
+          "name": "AYSİMA YAKUT",
+          "id": 1758529833090.6755
+        },
+        {
+          "number": "22",
+          "name": "AYŞE TUĞRUL",
+          "id": 1758529833090.3086
+        },
+        {
+          "number": "23",
+          "name": "AZRA MEŞE",
+          "id": 1758529833090.7197
+        },
+        {
+          "number": "26",
+          "name": "BİLAL DENGİZ",
+          "id": 1758529833090.1821
+        },
+        {
+          "number": "28",
+          "name": "EBRAR ÇETİN",
+          "id": 1758529833090.427
+        },
+        {
+          "number": "32",
+          "name": "ENSAR EMİR TEMEL",
+          "id": 1758529833090.352
+        },
+        {
+          "number": "33",
+          "name": "FURKAN TAMER",
+          "id": 1758529833090.602
+        },
+        {
+          "number": "34",
+          "name": "GAMZENUR KAHRAMAN",
+          "id": 1758529833090.643
+        },
+        {
+          "number": "35",
+          "name": "HASAN CELAL KILINÇ",
+          "id": 1758529833090.3154
+        },
+        {
+          "number": "37",
+          "name": "HATİCE MEŞE",
+          "id": 1758529833090.975
+        },
+        {
+          "number": "41",
+          "name": "SAFA OĞUZ",
+          "id": 1758529833090.1147
+        },
+        {
+          "number": "42",
+          "name": "YAVUZHAN BAYRAM",
+          "id": 1758529833090.1028
+        },
+        {
+          "number": "46",
+          "name": "ZEYNEP AKDOĞAN",
+          "id": 1758529833090.7578
+        },
+        {
+          "number": "47",
+          "name": "ZEYNEP BERİL MEŞE",
+          "id": 1758529833090.6584
+        },
+        {
+          "number": "48",
+          "name": "ZÜMRANUR KILIÇ",
+          "id": 1758529833090.4404
+        },
+        {
+          "number": "59",
+          "name": "MUSTAFA ELŞEYH",
+          "id": 1758529833090.9443
+        }
+      ],
+      "scores": {
+        "1758529833090.0242": {
+          "İSTİKLAL MARŞI'NIN 2. KITASI": 20,
+          "İSTİKLAL MARŞI'NIN TARİHÇESİ": 10,
+          "MEHMET AKİF ERSOY'UN HAYATI": 10,
+          "ALİ RIFAT ÇAĞATAY'IN HAYATI": 15,
+          "OSMAN ZEKİ ÜNGÖR'ÜN HAYATI": null
+        },
+        "1758529833090.385": {
+          "İSTİKLAL MARŞI'NIN 2. KITASI": 20,
+          "İSTİKLAL MARŞI'NIN TARİHÇESİ": 15,
+          "MEHMET AKİF ERSOY'UN HAYATI": 10,
+          "ALİ RIFAT ÇAĞATAY'IN HAYATI": null,
+          "OSMAN ZEKİ ÜNGÖR'ÜN HAYATI": null
+        },
+        "1758529833090.6755": {
+          "İSTİKLAL MARŞI'NIN 2. KITASI": 20,
+          "İSTİKLAL MARŞI'NIN TARİHÇESİ": 20,
+          "MEHMET AKİF ERSOY'UN HAYATI": null,
+          "ALİ RIFAT ÇAĞATAY'IN HAYATI": null,
+          "OSMAN ZEKİ ÜNGÖR'ÜN HAYATI": null
+        },
+        "1758529833090.3086": {
+          "İSTİKLAL MARŞI'NIN 2. KITASI": 20,
+          "İSTİKLAL MARŞI'NIN TARİHÇESİ": 20,
+          "MEHMET AKİF ERSOY'UN HAYATI": null,
+          "ALİ RIFAT ÇAĞATAY'IN HAYATI": 10,
+          "OSMAN ZEKİ ÜNGÖR'ÜN HAYATI": null
+        },
+        "1758529833090.7197": {
+          "İSTİKLAL MARŞI'NIN 2. KITASI": 20,
+          "İSTİKLAL MARŞI'NIN TARİHÇESİ": 15,
+          "MEHMET AKİF ERSOY'UN HAYATI": null,
+          "ALİ RIFAT ÇAĞATAY'IN HAYATI": null,
+          "OSMAN ZEKİ ÜNGÖR'ÜN HAYATI": null
+        },
+        "1758529833090.1821": {
+          "İSTİKLAL MARŞI'NIN 2. KITASI": 20,
+          "İSTİKLAL MARŞI'NIN TARİHÇESİ": 15,
+          "MEHMET AKİF ERSOY'UN HAYATI": null,
+          "ALİ RIFAT ÇAĞATAY'IN HAYATI": null,
+          "OSMAN ZEKİ ÜNGÖR'ÜN HAYATI": null
+        },
+        "1758529833090.427": {
+          "İSTİKLAL MARŞI'NIN 2. KITASI": 20,
+          "İSTİKLAL MARŞI'NIN TARİHÇESİ": 15,
+          "MEHMET AKİF ERSOY'UN HAYATI": null,
+          "ALİ RIFAT ÇAĞATAY'IN HAYATI": null,
+          "OSMAN ZEKİ ÜNGÖR'ÜN HAYATI": null
+        },
+        "1758529833090.352": {
+          "İSTİKLAL MARŞI'NIN 2. KITASI": 15,
+          "İSTİKLAL MARŞI'NIN TARİHÇESİ": 20,
+          "MEHMET AKİF ERSOY'UN HAYATI": null,
+          "ALİ RIFAT ÇAĞATAY'IN HAYATI": null,
+          "OSMAN ZEKİ ÜNGÖR'ÜN HAYATI": null
+        },
+        "1758529833090.602": {
+          "İSTİKLAL MARŞI'NIN 2. KITASI": 15,
+          "İSTİKLAL MARŞI'NIN TARİHÇESİ": 20,
+          "MEHMET AKİF ERSOY'UN HAYATI": null,
+          "ALİ RIFAT ÇAĞATAY'IN HAYATI": null,
+          "OSMAN ZEKİ ÜNGÖR'ÜN HAYATI": null
+        },
+        "1758529833090.643": {
+          "İSTİKLAL MARŞI'NIN 2. KITASI": 15,
+          "İSTİKLAL MARŞI'NIN TARİHÇESİ": 20,
+          "MEHMET AKİF ERSOY'UN HAYATI": null,
+          "ALİ RIFAT ÇAĞATAY'IN HAYATI": null,
+          "OSMAN ZEKİ ÜNGÖR'ÜN HAYATI": null
+        },
+        "1758529833090.3154": {
+          "İSTİKLAL MARŞI'NIN 2. KITASI": 20,
+          "İSTİKLAL MARŞI'NIN TARİHÇESİ": 10,
+          "MEHMET AKİF ERSOY'UN HAYATI": 20,
+          "ALİ RIFAT ÇAĞATAY'IN HAYATI": null,
+          "OSMAN ZEKİ ÜNGÖR'ÜN HAYATI": null
+        },
+        "1758529833090.975": {
+          "İSTİKLAL MARŞI'NIN 2. KITASI": 15,
+          "İSTİKLAL MARŞI'NIN TARİHÇESİ": 20,
+          "MEHMET AKİF ERSOY'UN HAYATI": 20,
+          "ALİ RIFAT ÇAĞATAY'IN HAYATI": 15,
+          "OSMAN ZEKİ ÜNGÖR'ÜN HAYATI": null
+        },
+        "1758529833090.1147": {
+          "İSTİKLAL MARŞI'NIN 2. KITASI": 15,
+          "İSTİKLAL MARŞI'NIN TARİHÇESİ": 15,
+          "MEHMET AKİF ERSOY'UN HAYATI": null,
+          "ALİ RIFAT ÇAĞATAY'IN HAYATI": null,
+          "OSMAN ZEKİ ÜNGÖR'ÜN HAYATI": null
+        },
+        "1758529833090.1028": {
+          "İSTİKLAL MARŞI'NIN 2. KITASI": 15,
+          "İSTİKLAL MARŞI'NIN TARİHÇESİ": 15,
+          "MEHMET AKİF ERSOY'UN HAYATI": null,
+          "ALİ RIFAT ÇAĞATAY'IN HAYATI": null,
+          "OSMAN ZEKİ ÜNGÖR'ÜN HAYATI": null
+        },
+        "1758529833090.7578": {
+          "İSTİKLAL MARŞI'NIN 2. KITASI": 15,
+          "İSTİKLAL MARŞI'NIN TARİHÇESİ": 20,
+          "MEHMET AKİF ERSOY'UN HAYATI": null,
+          "ALİ RIFAT ÇAĞATAY'IN HAYATI": null,
+          "OSMAN ZEKİ ÜNGÖR'ÜN HAYATI": null
+        },
+        "1758529833090.6584": {
+          "İSTİKLAL MARŞI'NIN 2. KITASI": 15,
+          "İSTİKLAL MARŞI'NIN TARİHÇESİ": 15,
+          "MEHMET AKİF ERSOY'UN HAYATI": null,
+          "ALİ RIFAT ÇAĞATAY'IN HAYATI": null,
+          "OSMAN ZEKİ ÜNGÖR'ÜN HAYATI": null
+        },
+        "1758529833090.4404": {
+          "İSTİKLAL MARŞI'NIN 2. KITASI": 15,
+          "İSTİKLAL MARŞI'NIN TARİHÇESİ": 15,
+          "MEHMET AKİF ERSOY'UN HAYATI": 15,
+          "ALİ RIFAT ÇAĞATAY'IN HAYATI": null,
+          "OSMAN ZEKİ ÜNGÖR'ÜN HAYATI": null
+        },
+        "1758529833090.9443": {
+          "İSTİKLAL MARŞI'NIN 2. KITASI": 20,
+          "İSTİKLAL MARŞI'NIN TARİHÇESİ": 20,
+          "MEHMET AKİF ERSOY'UN HAYATI": null,
+          "ALİ RIFAT ÇAĞATAY'IN HAYATI": null,
+          "OSMAN ZEKİ ÜNGÖR'ÜN HAYATI": null
+        }
+      },
+      "createdAt": "24.09.2025"
+    }
+  ]
+}

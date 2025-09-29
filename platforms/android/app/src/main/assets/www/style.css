@@ -1,0 +1,1345 @@
+/* Genel ayarlar */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+        'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+        sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    
+    /* Arkaplan resmi */
+    background-image: url('arkaplan.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    
+    /* Şeffaf siyah overlay */
+    background-color: rgba(0, 0, 0, 0.4);
+    background-blend-mode: multiply;
+    
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+/* Ana container - ekranın %80'ini kullan */
+#app {
+    width: 80%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+/* Puanlama sayfası için tam genişlik */
+#sinav-puanlama #app {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+}
+
+#sinav-puanlama .page {
+    border-radius: 0;
+    margin: 0;
+    padding: 0;
+}
+
+/* Sayfa stilleri */
+.page {
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+    padding: 40px;
+    min-height: 600px;
+    margin: 20px 0;
+    color: white;
+}
+
+.page-title {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    text-align: center;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    text-transform: uppercase;
+}
+
+/* Görünürlük kontrolleri */
+.hidden {
+    display: none !important;
+}
+
+/* Buton stilleri */
+.button {
+    display: block;
+    width: 100%;
+    max-width: 350px;
+    margin: 20px auto;
+    padding: 18px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+    text-transform: uppercase;
+}
+
+.button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+.button:active {
+    transform: translateY(-1px);
+}
+
+.back-button {
+    margin-bottom: 20px;
+    padding: 12px 24px;
+    font-size: 16px;
+    color: #667eea;
+    background: rgba(255, 255, 255, 0.9);
+    border: 2px solid #667eea;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(5px);
+}
+
+.back-button:hover {
+    background: #667eea;
+    color: white;
+}
+
+/* Tab sistemi */
+.tabs {
+    display: flex;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #ddd;
+    background: rgba(248, 249, 250, 0.8);
+    border-radius: 8px 8px 0 0;
+}
+
+.tab {
+    flex: 1;
+    padding: 15px 24px;
+    cursor: pointer;
+    border: none;
+    background: transparent;
+    font-size: 16px;
+    font-weight: bold;
+    color: #667eea;
+    border-bottom: 3px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.tab.active {
+    color: #333;
+    border-bottom-color: #667eea;
+    background: rgba(102, 126, 234, 0.1);
+}
+
+.tab:hover {
+    background: rgba(102, 126, 234, 0.1);
+}
+
+.tab-content {
+    animation: fadeIn 0.3s ease;
+}
+
+/* Form stilleri */
+.form-container, .form-section {
+    background: rgba(0, 0, 0, 0.4);
+    padding: 25px;
+    border-radius: 10px;
+    margin: 25px 0;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.form-section h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: white;
+    font-size: 15px;
+}
+
+.input-group {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.text-input, .select-input {
+    flex: 1;
+    min-width: 200px;
+    padding: 14px;
+    font-size: 16px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    background: rgba(255, 255, 255, 0.9);
+    text-transform: uppercase;
+}
+
+.text-input:focus, .select-input:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.add-button {
+    padding: 14px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    background: #28a745;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 8px rgba(40, 167, 69, 0.3);
+    text-transform: uppercase;
+}
+
+.add-button:hover {
+    background: #218838;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(40, 167, 69, 0.4);
+}
+
+/* Liste stilleri */
+.list-container {
+    margin-top: 30px;
+}
+
+.list-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: white;
+    padding: 10px 0;
+    border-bottom: 2px solid #667eea;
+    text-transform: uppercase;
+}
+
+.item-list {
+    list-style: none;
+    padding: 0;
+}
+
+.list-item, .school-item, .class-item, .student-item {
+    background: rgba(255, 255, 255, 0.08);
+    margin: 12px 0;
+    padding: 18px;
+    border-radius: 8px;
+    border-left: 4px solid #667eea;
+    font-size: 16px;
+    color: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.list-item:hover, .school-item:hover, .class-item:hover, .student-item:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Okul ve sınıf özel stilleri */
+.school-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.school-name {
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    text-transform: uppercase;
+}
+
+.class-count, .student-count {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.classes-container {
+    margin-top: 15px;
+    padding-left: 20px;
+    border-left: 2px solid #e9ecef;
+}
+
+.class-item {
+    background: rgba(255, 255, 255, 0.15);
+    margin: 8px 0;
+    padding: 12px 15px;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 3px solid #6c757d;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.class-name {
+    font-weight: bold;
+    color: white;
+    text-transform: uppercase;
+}
+
+/* Aksiyon butonları */
+.action-buttons {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.small-button {
+    padding: 6px 12px;
+    font-size: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: bold;
+}
+
+.view-button {
+    background: #17a2b8;
+    color: white;
+}
+
+.view-button:hover {
+    background: #138496;
+    transform: translateY(-1px);
+}
+
+.delete-button {
+    background: #dc3545;
+    color: white;
+}
+
+.delete-button:hover {
+    background: #c82333;
+    transform: translateY(-1px);
+}
+
+/* Sınıf seviyeleri butonları */
+.grade-buttons {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.grade-button {
+    padding: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%);
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(255, 107, 107, 0.3);
+}
+
+.grade-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(255, 107, 107, 0.4);
+}
+
+/* Dosya yükleme */
+.file-upload {
+    margin: 15px 0;
+    padding: 20px;
+    border: 2px dashed #ddd;
+    border-radius: 8px;
+    text-align: center;
+    background: rgba(248, 249, 250, 0.5);
+    transition: all 0.3s ease;
+}
+
+.file-upload:hover {
+    border-color: #667eea;
+    background: rgba(102, 126, 234, 0.1);
+}
+
+.file-input {
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background: white;
+    width: 100%;
+    max-width: 300px;
+}
+
+/* Öğrenci özel stilleri */
+.student-item {
+    background: rgba(255, 193, 7, 0.2);
+    border-left: 4px solid #ffc107;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid rgba(255, 193, 7, 0.3);
+}
+
+.student-info {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.student-number {
+    font-weight: bold;
+    color: #ffc107;
+    background: rgba(255, 193, 7, 0.3);
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+.student-name {
+    color: white;
+    font-size: 16px;
+    text-transform: uppercase;
+}
+
+/* Kriter seçimi */
+.criteria-selection {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 15px 0;
+}
+
+.criteria-checkbox {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 12px 16px;
+    background: rgba(255, 255, 255, 0.9);
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    min-height: 80px;
+}
+
+.criteria-checkbox .criteria-text {
+    flex: 1;
+    word-wrap: break-word;
+    white-space: normal;
+    line-height: 1.4;
+    color: #333;
+    font-size: 14px;
+}
+
+.criteria-checkbox:hover {
+    background: rgba(102, 126, 234, 0.1);
+    border-color: #667eea;
+}
+
+.criteria-checkbox.selected {
+    background: rgba(102, 126, 234, 0.2);
+    border-color: #667eea;
+    box-shadow: 0 2px 8px rgba(102, 126, 234, 0.3);
+}
+
+/* Sınav özeti */
+.exam-summary {
+    background: rgba(40, 167, 69, 0.2);
+    border: 2px solid rgba(40, 167, 69, 0.5);
+    border-radius: 8px;
+    padding: 25px;
+    margin: 25px 0;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.exam-summary h3 {
+    color: #28a745;
+    margin-bottom: 15px;
+}
+
+.exam-summary p {
+    margin: 8px 0;
+    color: white;
+}
+
+/* Animasyonlar */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.page {
+    animation: fadeIn 0.5s ease;
+}
+
+/* Scrollbar özel ayarları */
+.page.scrollable {
+    overflow-y: auto;
+    max-height: calc(100vh - 40px);
+}
+
+/* Compact mode - okul-ekle ve sinif-yonetimi için */
+body.compact #app {
+    padding: 4px;
+}
+
+body.compact .page {
+    margin: 0;
+    padding: 8px;
+    min-height: unset;
+    height: calc(100vh - 8px);
+    overflow: hidden;
+}
+
+body.compact .form-container,
+body.compact .form-section {
+    padding: 8px;
+    margin: 4px 0;
+}
+
+body.compact .list-title {
+    font-size: 14px;
+    margin: 4px 0 6px;
+    padding: 4px 0;
+}
+
+body.compact .school-item,
+body.compact .class-item,
+body.compact .student-item {
+    margin: 3px 0;
+    padding: 6px 10px;
+    font-size: 13px;
+    line-height: 1.2;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+    border-width: 1px;
+}
+
+/* Sınıf listesi grid layout - 3 sıra yan yana - Güçlü selector */
+#classes-list {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 6px !important;
+    margin-top: 8px !important;
+}
+
+#classes-list .class-item {
+    margin: 0 !important;
+    padding: 4px 6px !important;
+    font-size: 11px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    min-height: 45px !important;
+    max-width: none !important;
+    width: 100% !important;
+    line-height: 1.1 !important;
+}
+
+/* Üst satır: Sınıf adı + Butonlar yan yana */
+#classes-list .class-item > div:first-child {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    margin-bottom: 3px !important;
+}
+
+#classes-list .class-name {
+    font-size: 11px !important;
+    font-weight: bold !important;
+    margin: 0 !important;
+    line-height: 1.1 !important;
+    color: white !important;
+    flex-shrink: 0 !important;
+}
+
+#classes-list .action-buttons {
+    gap: 2px !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    flex-shrink: 0 !important;
+}
+
+#classes-list .small-button {
+    padding: 1px 4px !important;
+    font-size: 8px !important;
+    line-height: 1 !important;
+    margin: 0 !important;
+    white-space: nowrap !important;
+    min-width: auto !important;
+}
+
+/* Alt satır: Öğrenci sayısı */
+#classes-list .student-count {
+    font-size: 9px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    color: rgba(255, 255, 255, 0.6) !important;
+    text-align: left !important;
+    line-height: 1 !important;
+}
+
+body.compact .school-header {
+    margin-bottom: 8px;
+}
+
+body.compact .school-name {
+    font-size: 14px;
+}
+
+body.compact .class-count,
+body.compact .student-count {
+    font-size: 12px;
+    margin-top: 2px;
+}
+
+body.compact .action-buttons {
+    gap: 3px;
+}
+
+body.compact .small-button {
+    padding: 2px 6px;
+    font-size: 10px;
+    line-height: 1.2;
+}
+
+/* Okul listesi için butonlar normal boyutta kalsın */
+body.compact #schools-list .small-button {
+    padding: 3px 8px;
+    font-size: 10px;
+}
+
+/* Sınıf yönetimi sayfası için ek optimizasyonlar */
+#sinif-yonetimi .form-section {
+    padding: 6px !important;
+    margin: 4px 0 !important;
+}
+
+#sinif-yonetimi .list-title {
+    font-size: 13px !important;
+    margin: 4px 0 6px !important;
+    padding: 2px 0 !important;
+}
+
+/* Yeni Sınıf Ekle alanını daralt */
+#sinif-yonetimi .form-section h3 {
+    margin: 0 0 8px 0 !important;
+    font-size: 13px !important;
+}
+
+#sinif-yonetimi .input-group {
+    margin-bottom: 6px !important;
+    gap: 4px !important;
+}
+
+#sinif-yonetimi .text-input {
+    padding: 4px 6px !important;
+    font-size: 11px !important;
+}
+
+#sinif-yonetimi .primary-button {
+    padding: 4px 8px !important;
+    font-size: 11px !important;
+}
+
+body.compact .input-group {
+    gap: 6px;
+    margin-bottom: 8px;
+}
+
+body.compact .text-input,
+body.compact .select-input {
+    font-size: 13px;
+    padding: 6px;
+}
+
+body.compact .primary-button {
+    padding: 6px 12px;
+    font-size: 12px;
+}
+
+.page.scrollable::-webkit-scrollbar {
+    width: 8px;
+}
+
+.page.scrollable::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+}
+
+.page.scrollable::-webkit-scrollbar-thumb {
+    background: rgba(102, 126, 234, 0.6);
+    border-radius: 4px;
+}
+
+.page.scrollable::-webkit-scrollbar-thumb:hover {
+    background: rgba(102, 126, 234, 0.8);
+}
+
+/* Compact mode'da scrollbar tamamen gizle */
+body.compact .page {
+    overflow: hidden !important;
+}
+
+body.compact {
+    overflow: hidden;
+}
+
+/* Genel sayfalarda scrollbar gizleme */
+body:not(.allow-scroll) {
+    overflow: hidden;
+}
+
+/* Puanlama tablosu stilleri */
+.scoring-table-container {
+    overflow-x: auto;
+    overflow-y: visible;
+    width: 100%;
+    padding: 20px 0;
+    -webkit-overflow-scrolling: touch;
+    position: relative;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Puanlama sayfasında container tam genişlik ve sol kenara */
+#sinav-puanlama .scoring-table-container {
+    padding: 0;
+    border-radius: 0;
+    box-shadow: none;
+    margin-left: 0;
+    height: 600px;
+    overflow-y: auto;
+}
+
+.scoring-table {
+    width: auto;
+    min-width: fit-content;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin: 0;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 8px;
+    table-layout: fixed;
+}
+
+.scoring-table th,
+.scoring-table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+    color: #333;
+    white-space: nowrap;
+    background: rgba(255, 255, 255, 0.98);
+    vertical-align: middle;
+}
+
+.scoring-table th {
+    line-height: 1.1;
+    font-size: 10px;
+    padding: 6px 4px;
+    white-space: normal;
+    word-wrap: break-word;
+    background: #667eea;
+    color: white;
+    font-weight: bold;
+    height: 70px;
+    vertical-align: middle;
+    text-align: center;
+}
+
+/* Sabit sütunlar için özel stiller - OKUL NO ve AD SOYAD */
+.scoring-table th:nth-child(1),
+.scoring-table th:nth-child(2),
+.scoring-table td:nth-child(1),
+.scoring-table td:nth-child(2) {
+    position: sticky;
+    z-index: 10;
+    background: rgba(255, 255, 255, 0.98);
+    border-right: 3px solid #667eea;
+    box-shadow: 3px 0 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Kriter sütunları sabitleme */
+.scoring-table th:nth-child(n+3):not(:last-child) {
+    position: relative;
+    z-index: 1;
+}
+
+/* OKUL NO sütunu */
+.scoring-table th:nth-child(1),
+.scoring-table td:nth-child(1) {
+    left: 0px;
+    width: 90px;
+    min-width: 90px;
+    max-width: 90px;
+}
+
+/* AD SOYAD sütunu */
+.scoring-table th:nth-child(2),
+.scoring-table td:nth-child(2) {
+    left: 90px;
+    width: 200px;
+    min-width: 200px;
+    max-width: 200px;
+}
+
+/* Kriter sütunları için daha geniş alan */
+.scoring-table th:nth-child(n+3):not(:last-child),
+.scoring-table td:nth-child(n+3):not(:last-child) {
+    width: 160px;
+    min-width: 160px;
+    max-width: 160px;
+}
+
+/* TOPLAM sütunu */
+.scoring-table th:last-child,
+.scoring-table td:last-child {
+    width: 90px;
+    min-width: 90px;
+    max-width: 90px;
+    background: rgba(248, 249, 250, 0.98);
+    font-weight: bold;
+    font-size: 12px;
+    text-align: center;
+}
+
+/* Header için özel z-index */
+.scoring-table th:nth-child(1),
+.scoring-table th:nth-child(2) {
+    background: #667eea;
+    color: white;
+    z-index: 11;
+}
+
+/* Mobil cihazlarda daha iyi görünüm */
+@media (max-width: 768px) {
+    .scoring-table-container {
+        padding: 10px 0;
+    }
+    
+    /* OKUL NO sütunu mobilde */
+    .scoring-table th:nth-child(1),
+    .scoring-table td:nth-child(1) {
+        width: 70px;
+        min-width: 70px;
+        max-width: 70px;
+        font-size: 11px;
+        padding: 6px 4px;
+    }
+    
+    /* AD SOYAD sütunu mobilde */
+    .scoring-table th:nth-child(2),
+    .scoring-table td:nth-child(2) {
+        left: 70px;
+        width: 150px;
+        min-width: 150px;
+        max-width: 150px;
+        font-size: 10px;
+        padding: 6px 4px;
+    }
+    
+    /* Kriter sütunları mobilde */
+    .scoring-table th:nth-child(n+3):not(:last-child),
+    .scoring-table td:nth-child(n+3):not(:last-child) {
+        width: 140px;
+        min-width: 140px;
+        max-width: 140px;
+    }
+    
+    /* TOPLAM sütunu mobilde */
+    .scoring-table th:last-child,
+    .scoring-table td:last-child {
+        width: 85px;
+        min-width: 85px;
+        max-width: 85px;
+        font-size: 11px;
+    }
+    
+    .scoring-table .student-name {
+        font-size: 9px;
+        line-height: 1.1;
+        text-align: left;
+    }
+    
+    .scoring-table .student-number {
+        font-size: 10px;
+    }
+    
+    /* Score butonları mobilde daha küçük */
+    .score-btn {
+        width: 32px;
+        height: 32px;
+        font-size: 9px;
+        margin: 1px;
+        border: 1px solid;
+    }
+    
+    .score-buttons {
+        gap: 3px;
+    }
+}
+
+.scoring-table .student-name {
+    text-align: left;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.scoring-table .student-number {
+    font-weight: bold;
+    color: #667eea;
+}
+
+.score-buttons {
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+    overflow-x: auto;
+    min-width: fit-content;
+}
+
+.score-btn {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    border: 1px solid;
+    background: white;
+    cursor: pointer;
+    font-family: Arial Black, Arial, sans-serif;
+    font-weight: 900;
+    font-size: 8px;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.score-btn.g {
+    border-color: #28a745;
+    color: #28a745;
+}
+
+.score-btn.g.selected {
+    background: #28a745;
+    color: white;
+}
+
+.score-btn.iyi {
+    border-color: #ff8c00;
+    color: #ff8c00;
+}
+
+.score-btn.iyi.selected {
+    background: #ff8c00;
+    color: white;
+}
+
+.score-btn.ci {
+    border-color: #dc3545;
+    color: #dc3545;
+}
+
+.score-btn.ci.selected {
+    background: #dc3545;
+    color: white;
+}
+
+.score-btn:hover {
+    opacity: 0.8;
+}
+
+.total-score {
+    font-weight: bold;
+    font-size: 16px;
+    color: #333;
+}
+
+.criteria-with-deadline {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.criteria-checkbox-with-date {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.9);
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.criteria-checkbox-with-date:hover {
+    background: rgba(102, 126, 234, 0.1);
+    border-color: #667eea;
+}
+
+.criteria-checkbox-with-date.selected {
+    background: rgba(102, 126, 234, 0.2);
+    border-color: #667eea;
+    box-shadow: 0 2px 8px rgba(102, 126, 234, 0.3);
+}
+
+.date-input {
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+    margin-left: auto;
+}
+
+/* Responsive tasarım */
+@media (max-width: 768px) {
+    #app {
+        width: 95%;
+        padding: 10px;
+    }
+    
+    .page {
+        padding: 20px;
+        margin: 10px 0;
+    }
+    
+    .input-group {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .text-input, .select-input {
+        min-width: auto;
+        margin-bottom: 10px;
+    }
+    
+    .grade-buttons {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    
+    .school-header, .action-buttons {
+        flex-direction: column;
+        gap: 10px;
+        align-items: flex-start;
+    }
+    
+    .student-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    
+    .criteria-selection {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Rapor tablosu kompakt stilleri */
+.report-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+    font-size: 8px !important;
+}
+
+.report-title {
+    text-align: center;
+    margin-bottom: 10px;
+    font-weight: bold;
+    font-size: 10px !important;
+}
+
+.main-header, .header-cell, .scoring-cell {
+    border: 1px solid #000 !important;
+    padding: 1px !important;
+    text-align: center !important;
+    vertical-align: middle !important;
+    font-size: 7px !important;
+    background-color: #f0f0f0;
+}
+
+.number-cell, .total-cell {
+    border: 1px solid #000 !important;
+    padding: 1px !important;
+    text-align: center !important;
+    font-size: 7px !important;
+}
+
+.name-cell, .score-cell {
+    border: 1px solid #000 !important;
+    padding: 1px !important;
+    font-size: 7px !important;
+}
+
+.name-cell {
+    text-align: left !important;
+    max-width: 80px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.score-marks {
+    display: flex !important;
+    justify-content: space-around !important;
+    font-size: 6px !important;
+}
+
+.score-legend {
+    margin-top: 5px !important;
+    font-size: 6px !important;
+}
+
+/* Modal Stili */
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    backdrop-filter: blur(5px);
+}
+
+.modal-content {
+    background: white;
+    border-radius: 12px;
+    max-width: 500px;
+    width: 90%;
+    max-height: 80%;
+    overflow-y: auto;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    animation: modalShow 0.3s ease-out;
+}
+
+@keyframes modalShow {
+    from {
+        opacity: 0;
+        transform: scale(0.8) translateY(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 25px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-radius: 12px 12px 0 0;
+}
+
+.modal-header h3 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.close-modal {
+    font-size: 28px;
+    cursor: pointer;
+    color: white;
+    opacity: 0.8;
+    transition: opacity 0.3s ease;
+    line-height: 1;
+}
+
+.close-modal:hover {
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+.modal-body {
+    padding: 25px;
+}
+
+.modal-body p {
+    margin: 0 0 20px 0;
+    color: #666;
+    font-size: 16px;
+    text-align: center;
+}
+
+/* Platform Butonları */
+.platform-buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.platform-buttons .platform-btn:nth-child(5) {
+    grid-column: 1 / -1;
+}
+
+.platform-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 12px;
+    background: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+    min-height: 100px;
+}
+
+.platform-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.platform-btn.whatsapp {
+    border-color: #25D366;
+    color: #25D366;
+}
+
+.platform-btn.whatsapp:hover {
+    background: #25D366;
+    color: white;
+}
+
+.platform-btn.telegram {
+    border-color: #0088cc;
+    color: #0088cc;
+}
+
+.platform-btn.telegram:hover {
+    background: #0088cc;
+    color: white;
+}
+
+.platform-btn.email {
+    border-color: #EA4335;
+    color: #EA4335;
+}
+
+.platform-btn.email:hover {
+    background: #EA4335;
+    color: white;
+}
+
+.platform-btn.other {
+    border-color: #667eea;
+    color: #667eea;
+}
+
+.platform-btn.other:hover {
+    background: #667eea;
+    color: white;
+}
+
+.platform-btn.download {
+    border-color: #28a745;
+    color: #28a745;
+}
+
+.platform-btn.download:hover {
+    background: #28a745;
+    color: white;
+}
+
+.platform-icon {
+    font-size: 32px;
+    margin-bottom: 10px;
+    display: block;
+}
+
+/* Küçük ekranlar için */
+@media (max-width: 480px) {
+    .platform-buttons {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+    
+    .platform-btn {
+        padding: 15px 10px;
+        min-height: 80px;
+    }
+    
+    .platform-icon {
+        font-size: 24px;
+        margin-bottom: 8px;
+    }
+    
+    .modal-content {
+        width: 95%;
+        margin: 10px;
+    }
+    
+    .modal-header {
+        padding: 15px 20px;
+    }
+    
+    .modal-body {
+        padding: 20px;
+    }
+
+    .page-title {
+        font-size: 24px;
+    }
+    
+    .button {
+        font-size: 18px;
+        padding: 15px 20px;
+    }
+    
+    .tabs {
+        flex-direction: column;
+    }
+    
+    .tab {
+        padding: 12px;
+        text-align: center;
+    }
+}

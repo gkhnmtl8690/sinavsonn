@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "255672373673",
+    "project_id": "sinav-uygulamasi-1e712",
+    "storage_bucket": "sinav-uygulamasi-1e712.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:255672373673:android:082fe8eb0b2a476830b4b8",
+        "android_client_info": {
+          "package_name": "com.okulapp.yonetim"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "255672373673-icbhefcaia3jt7totsct9bo2qbctkpca.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAgoYpUNWucS_ES8U2aZlcyXx4gNSwfyTI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "255672373673-icbhefcaia3jt7totsct9bo2qbctkpca.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
